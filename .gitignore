@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Pipeline output directories
+outputs/
+scores/
+expert_outputs/
+proxy_results/
+figures/
+_precomputed/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Hugging Face cache (in case anyone runs with HF_HOME=.)
+.cache/
